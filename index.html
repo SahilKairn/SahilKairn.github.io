@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sahil Kairn — Student Portfolio</title>
+  <meta name="description" content="Personal portfolio, coursework, and software projects by Sahil Kairn." />
+  <style>
+    :root { --bg: #0f172a; --card: #1e293b; --text: #f8fafc; --muted: #94a3b8; --accent: #38bdf8; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 48px 20px; }
+    header { margin-bottom: 40px; border-bottom: 1px solid #334155; padding-bottom: 24px; }
+    h1 { font-size: 2.2rem; margin-bottom: 6px; }
+    .sub { color: var(--accent); font-weight: 600; margin-bottom: 12px; }
+    p { color: var(--muted); }
+    h2 { font-size: 1.3rem; margin: 32px 0 14px; color: #e2e8f0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+    .card { background: var(--card); border: 1px solid #334155; border-radius: 12px; padding: 18px; }
+    .card h3 { font-size: 1.05rem; margin-bottom: 6px; color: #f1f5f9; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .tag { background: rgba(56, 189, 248, 0.12); color: var(--accent); font-size: 0.8rem; padding: 3px 10px; border-radius: 999px; }
+    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #334155; font-size: 0.9rem; color: var(--muted); }
+    a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Sahil Kairn</h1>
+      <div class="sub">Computer Science &amp; Web Development Student</div>
+      <p>Building clean web tools, Python automation scripts, and Linux server utilities while documenting my coursework and projects.</p>
+    </header>
+
+    <h2>Featured Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Campus Notes Manager</h3>
+        <p>Lightweight Markdown-based study organizer with quick keyword search and PDF export for exam revision.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">SQLite</span></div>
+      </div>
+      <div class="card">
+        <h3>Linux Health Monitor</h3>
+        <p>Minimalist CLI dashboard tracking CPU, memory, and systemd service uptime across personal lab VMs.</p>
+        <div class="tags"><span class="tag">Bash</span><span class="tag">Linux</span></div>
+      </div>
+      <div class="card">
+        <h3>Algorithm Visualizer</h3>
+        <p>Interactive browser visualization for sorting, graph traversal, and shortest-path algorithms.</p>
+        <div class="tags"><span class="tag">HTML/CSS</span><span class="tag">JavaScript</span></div>
+      </div>
+    </div>
+
+    <h2>Core Skills</h2>
+    <div class="tags">
+      <span class="tag">Python</span>
+      <span class="tag">JavaScript</span>
+      <span class="tag">HTML &amp; CSS</span>
+      <span class="tag">Git &amp; GitHub</span>
+      <span class="tag">Ubuntu / Linux</span>
+      <span class="tag">SQL</span>
+    </div>
+
+    <footer>
+      Contact: <a href="mailto:hello@studentfolio.me">hello@studentfolio.me</a> &bull; &copy; 2026 Sahil Kairn (studentfolio.me)
+    </footer>
+  </div>
+</body>
+</html>
